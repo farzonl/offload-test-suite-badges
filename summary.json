@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:03:10.668111+00:00",
+  "generatedAt": "2026-11-29T20:03:55.608567+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -103,9 +103,9 @@
       "workflow": "windows-amd-dxc-warp-d3d12.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 46260997228,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46260997228",
-      "updatedAt": "2026-11-29T13:21:51Z",
+      "runId": 46293700409,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46293700409",
+      "updatedAt": "2026-11-29T19:13:44Z",
       "source": "logs",
       "results": {
         "total": 887,
@@ -175,9 +175,9 @@
       "workflow": "windows-qc-clang-warp-d3d12.yaml",
       "label": "Clang",
       "conclusion": "success",
-      "runId": 46260770516,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46260770516",
-      "updatedAt": "2026-11-29T13:49:27Z",
+      "runId": 46293464086,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46293464086",
+      "updatedAt": "2026-11-29T19:47:14Z",
       "source": "logs",
       "results": {
         "total": 887,
@@ -246,25 +246,25 @@
     "windows-amd-dxc-lavapipe": {
       "workflow": "windows-amd-dxc-lavapipe.yaml",
       "label": "DXC",
-      "conclusion": "success",
-      "runId": 46260068376,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46260068376",
-      "updatedAt": "2026-11-29T12:52:50Z",
+      "conclusion": "failure",
+      "runId": 46292788719,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46292788719",
+      "updatedAt": "2026-11-29T19:09:50Z",
       "source": "logs",
       "results": {
         "total": 887,
-        "passed": 668,
-        "failed": 0,
+        "passed": 667,
+        "failed": 1,
         "xfail": 62,
         "xpass": 0,
         "unsupported": 157,
-        "passRate": 75.3
+        "passRate": 75.2
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "75.3%",
-        "color": "green"
+        "message": "75.2% (fail)",
+        "color": "red"
       }
     },
     "windows-amd-clang-lavapipe": {
@@ -319,9 +319,9 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "success",
-      "runId": 46295993609,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46295993609",
-      "updatedAt": "2026-11-29T18:37:52Z",
+      "runId": 46299010332,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46299010332",
+      "updatedAt": "2026-11-29T19:10:12Z",
       "source": "logs",
       "results": {
         "total": 887,
@@ -391,9 +391,9 @@
       "workflow": "windows-qc-dxc-d3d12.yaml",
       "label": "DXC",
       "conclusion": "failure",
-      "runId": 46260356741,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46260356741",
-      "updatedAt": "2026-11-29T12:30:58Z",
+      "runId": 46293024309,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46293024309",
+      "updatedAt": "2026-11-29T19:09:43Z",
       "source": "logs",
       "results": {
         "total": 887,
@@ -415,9 +415,9 @@
       "workflow": "windows-qc-clang-d3d12.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 46260593322,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46260593322",
-      "updatedAt": "2026-11-29T13:45:02Z",
+      "runId": 46293309000,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46293309000",
+      "updatedAt": "2026-11-29T19:28:11Z",
       "source": "logs",
       "results": {
         "total": 887,
@@ -439,9 +439,9 @@
       "workflow": "windows-amd-dxc-vk.yaml",
       "label": "DXC",
       "conclusion": "failure",
-      "runId": 46260642418,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46260642418",
-      "updatedAt": "2026-11-29T13:09:44Z",
+      "runId": 46293342852,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46293342852",
+      "updatedAt": "2026-11-29T19:17:44Z",
       "source": "logs",
       "results": {
         "total": 887,
@@ -463,9 +463,9 @@
       "workflow": "windows-amd-clang-vk.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 46260757023,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46260757023",
-      "updatedAt": "2026-11-29T13:17:50Z",
+      "runId": 46293414405,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46293414405",
+      "updatedAt": "2026-11-29T19:05:54Z",
       "source": "logs",
       "results": {
         "total": 887,
@@ -559,9 +559,9 @@
       "workflow": "windows-qc-clang-vk.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 46260570549,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46260570549",
-      "updatedAt": "2026-11-29T13:28:42Z",
+      "runId": 46293225275,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46293225275",
+      "updatedAt": "2026-11-29T19:13:29Z",
       "source": "logs",
       "results": {
         "total": 887,
