@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:04:27.239849+00:00",
+  "generatedAt": "2026-11-30T23:03:58.890537+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -151,23 +151,23 @@
       "workflow": "windows-qc-dxc-warp-d3d12.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 46416729991,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46416729991",
-      "updatedAt": "2026-11-30T14:22:10Z",
+      "runId": 46481718151,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46481718151",
+      "updatedAt": "2026-11-30T22:06:29Z",
       "source": "logs",
       "results": {
-        "total": 887,
-        "passed": 822,
+        "total": 908,
+        "passed": 843,
         "failed": 0,
         "xfail": 10,
         "xpass": 0,
         "unsupported": 55,
-        "passRate": 92.7
+        "passRate": 92.8
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "92.7%",
+        "message": "92.8%",
         "color": "brightgreen"
       }
     },
