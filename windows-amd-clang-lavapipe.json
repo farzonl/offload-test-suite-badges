@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "Clang",
-  "message": "65.4%",
-  "color": "yellowgreen"
+  "message": "65.0% (fail)",
+  "color": "red"
 }
