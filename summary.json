@@ -1,30 +1,22 @@
 {
-  "generatedAt": "2026-12-02T17:05:19.296921+00:00",
+  "generatedAt": "2026-12-02T18:05:34.904156+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
     "windows-intel-dxc-d3d12": {
       "workflow": "windows-intel-dxc-d3d12.yaml",
       "label": "DXC",
-      "conclusion": "success",
-      "runId": 46879153240,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46879153240",
-      "updatedAt": "2026-12-02T13:06:02Z",
-      "source": "logs",
-      "results": {
-        "total": 917,
-        "passed": 839,
-        "failed": 0,
-        "xfail": 8,
-        "xpass": 0,
-        "unsupported": 70,
-        "passRate": 91.5
-      },
+      "conclusion": "failure",
+      "runId": 46923122687,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46923122687",
+      "updatedAt": "2026-12-02T16:41:52Z",
+      "source": null,
+      "results": null,
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "91.5%",
-        "color": "brightgreen"
+        "message": "build failed",
+        "color": "red"
       }
     },
     "windows-intel-clang-d3d12": {
@@ -295,9 +287,9 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 46924109172,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46924109172",
-      "updatedAt": "2026-12-02T16:20:03Z",
+      "runId": 46927989568,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/46927989568",
+      "updatedAt": "2026-12-02T16:47:25Z",
       "source": "logs",
       "results": {
         "total": 917,
