@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:03:42.505484+00:00",
+  "generatedAt": "2026-12-08T08:04:21.733711+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -103,9 +103,9 @@
       "workflow": "windows-amd-dxc-warp-d3d12.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 47953306163,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/47953306163",
-      "updatedAt": "2026-12-08T01:55:23Z",
+      "runId": 48000674812,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48000674812",
+      "updatedAt": "2026-12-08T07:21:31Z",
       "source": "logs",
       "results": {
         "total": 929,
@@ -127,9 +127,9 @@
       "workflow": "windows-amd-clang-warp-d3d12.yaml",
       "label": "Clang",
       "conclusion": "success",
-      "runId": 47950848455,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/47950848455",
-      "updatedAt": "2026-12-08T01:21:07Z",
+      "runId": 47999241452,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/47999241452",
+      "updatedAt": "2026-12-08T07:06:23Z",
       "source": "logs",
       "results": {
         "total": 929,
@@ -295,9 +295,9 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 48004511702,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48004511702",
-      "updatedAt": "2026-12-08T06:47:51Z",
+      "runId": 48008584831,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48008584831",
+      "updatedAt": "2026-12-08T07:16:34Z",
       "source": "logs",
       "results": {
         "total": 929,
@@ -319,9 +319,9 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 48004315609,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48004315609",
-      "updatedAt": "2026-12-08T06:45:16Z",
+      "runId": 48011786208,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48011786208",
+      "updatedAt": "2026-12-08T07:38:06Z",
       "source": "logs",
       "results": {
         "total": 929,
@@ -367,23 +367,23 @@
       "workflow": "windows-amd-clang-d3d12.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 47952063663,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/47952063663",
-      "updatedAt": "2026-12-08T01:45:14Z",
+      "runId": 47999996261,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/47999996261",
+      "updatedAt": "2026-12-08T07:11:53Z",
       "source": "logs",
       "results": {
         "total": 929,
-        "passed": 759,
-        "failed": 10,
+        "passed": 758,
+        "failed": 11,
         "xfail": 103,
         "xpass": 0,
         "unsupported": 57,
-        "passRate": 81.7
+        "passRate": 81.6
       },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "81.7% (fail)",
+        "message": "81.6% (fail)",
         "color": "red"
       }
     },
@@ -463,23 +463,23 @@
       "workflow": "windows-amd-clang-vk.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 47952378749,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/47952378749",
-      "updatedAt": "2026-12-08T01:50:24Z",
+      "runId": 48000135264,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48000135264",
+      "updatedAt": "2026-12-08T07:16:44Z",
       "source": "logs",
       "results": {
         "total": 929,
-        "passed": 657,
-        "failed": 3,
+        "passed": 656,
+        "failed": 4,
         "xfail": 180,
         "xpass": 1,
         "unsupported": 88,
-        "passRate": 70.7
+        "passRate": 70.6
       },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "70.7% (fail)",
+        "message": "70.6% (fail)",
         "color": "red"
       }
     },
