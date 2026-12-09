@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "Clang",
-  "message": "62.2% (fail)",
+  "message": "build failed",
   "color": "red"
 }
