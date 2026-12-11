@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:09:27.105279+00:00",
+  "generatedAt": "2026-12-11T02:06:10.305350+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -103,23 +103,23 @@
       "workflow": "windows-amd-dxc-warp-d3d12.yaml",
       "label": "DXC",
       "conclusion": "failure",
-      "runId": 48613282928,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48613282928",
-      "updatedAt": "2026-12-10T18:57:27Z",
+      "runId": 48681750155,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48681750155",
+      "updatedAt": "2026-12-11T01:11:52Z",
       "source": "logs",
       "results": {
         "total": 930,
-        "passed": 869,
-        "failed": 2,
+        "passed": 868,
+        "failed": 3,
         "xfail": 4,
         "xpass": 0,
         "unsupported": 55,
-        "passRate": 93.4
+        "passRate": 93.3
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "93.4% (fail)",
+        "message": "93.3% (fail)",
         "color": "red"
       }
     },
@@ -295,9 +295,9 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 48682759913,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48682759913",
-      "updatedAt": "2026-12-11T00:37:06Z",
+      "runId": 48692427479,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48692427479",
+      "updatedAt": "2026-12-11T01:48:11Z",
       "source": "logs",
       "results": {
         "total": 930,
@@ -319,9 +319,9 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 48685861796,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48685861796",
-      "updatedAt": "2026-12-11T00:59:37Z",
+      "runId": 48692193723,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48692193723",
+      "updatedAt": "2026-12-11T01:45:21Z",
       "source": "logs",
       "results": {
         "total": 930,
