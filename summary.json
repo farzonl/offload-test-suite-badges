@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:04:51.299360+00:00",
+  "generatedAt": "2026-12-11T15:04:22.185566+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -279,9 +279,9 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 48793957723,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48793957723",
-      "updatedAt": "2026-12-11T13:44:01Z",
+      "runId": 48800208975,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48800208975",
+      "updatedAt": "2026-12-11T14:18:52Z",
       "source": "logs",
       "results": {
         "total": 930,
@@ -303,9 +303,9 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 48793777075,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48793777075",
-      "updatedAt": "2026-12-11T13:41:15Z",
+      "runId": 48804387371,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48804387371",
+      "updatedAt": "2026-12-11T14:42:35Z",
       "source": "logs",
       "results": {
         "total": 930,
@@ -471,23 +471,23 @@
       "workflow": "windows-nvidia-dxc-vk.yaml",
       "label": "DXC",
       "conclusion": "failure",
-      "runId": 48741148296,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48741148296",
-      "updatedAt": "2026-12-11T08:43:16Z",
+      "runId": 48778462397,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/48778462397",
+      "updatedAt": "2026-12-11T14:05:43Z",
       "source": "logs",
       "results": {
         "total": 930,
-        "passed": 714,
-        "failed": 6,
+        "passed": 716,
+        "failed": 4,
         "xfail": 152,
         "xpass": 0,
         "unsupported": 58,
-        "passRate": 76.8
+        "passRate": 77.0
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "76.8% (fail)",
+        "message": "77.0% (fail)",
         "color": "red"
       }
     },
