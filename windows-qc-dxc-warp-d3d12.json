@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "DXC",
-  "message": "93.5%",
-  "color": "brightgreen"
+  "message": "build failed",
+  "color": "red"
 }
