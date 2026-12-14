@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:04:06.020986+00:00",
+  "generatedAt": "2026-12-14T20:04:41.342138+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -367,23 +367,23 @@
       "workflow": "windows-amd-clang-d3d12.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 49225733226,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49225733226",
-      "updatedAt": "2026-12-14T06:38:13Z",
+      "runId": 49356240579,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49356240579",
+      "updatedAt": "2026-12-14T19:39:08Z",
       "source": "logs",
       "results": {
         "total": 930,
-        "passed": 759,
-        "failed": 10,
+        "passed": 758,
+        "failed": 11,
         "xfail": 104,
         "xpass": 0,
         "unsupported": 57,
-        "passRate": 81.6
+        "passRate": 81.5
       },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "81.6% (fail)",
+        "message": "81.5% (fail)",
         "color": "red"
       }
     },
@@ -439,23 +439,23 @@
       "workflow": "windows-amd-dxc-vk.yaml",
       "label": "DXC",
       "conclusion": "failure",
-      "runId": 49282988107,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49282988107",
-      "updatedAt": "2026-12-14T13:12:26Z",
+      "runId": 49356229736,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49356229736",
+      "updatedAt": "2026-12-14T19:05:32Z",
       "source": "logs",
       "results": {
         "total": 930,
-        "passed": 698,
-        "failed": 2,
+        "passed": 697,
+        "failed": 3,
         "xfail": 132,
         "xpass": 1,
         "unsupported": 97,
-        "passRate": 75.1
+        "passRate": 74.9
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "75.1% (fail)",
+        "message": "74.9% (fail)",
         "color": "red"
       }
     },
