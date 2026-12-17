@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:03:38.467149+00:00",
+  "generatedAt": "2026-12-17T05:03:19.706948+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -7,23 +7,23 @@
       "workflow": "windows-intel-dxc-d3d12.yaml",
       "label": "DXC",
       "conclusion": "failure",
-      "runId": 49939784842,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49939784842",
-      "updatedAt": "2026-12-17T01:36:54Z",
+      "runId": 49973193225,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49973193225",
+      "updatedAt": "2026-12-17T04:40:13Z",
       "source": "logs",
       "results": {
         "total": 933,
-        "passed": 853,
-        "failed": 2,
+        "passed": 852,
+        "failed": 3,
         "xfail": 8,
         "xpass": 0,
         "unsupported": 70,
-        "passRate": 91.4
+        "passRate": 91.3
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "91.4% (fail)",
+        "message": "91.3% (fail)",
         "color": "red"
       }
     },
@@ -31,23 +31,23 @@
       "workflow": "windows-intel-clang-d3d12.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 49939278125,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49939278125",
-      "updatedAt": "2026-12-17T01:15:01Z",
+      "runId": 49972979651,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49972979651",
+      "updatedAt": "2026-12-17T04:35:33Z",
       "source": "logs",
       "results": {
         "total": 933,
-        "passed": 757,
-        "failed": 1,
+        "passed": 756,
+        "failed": 2,
         "xfail": 105,
         "xpass": 0,
         "unsupported": 70,
-        "passRate": 81.1
+        "passRate": 81.0
       },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "81.1% (fail)",
+        "message": "81.0% (fail)",
         "color": "red"
       }
     },
@@ -199,9 +199,9 @@
       "workflow": "windows-intel-dxc-vk.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 49937472476,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49937472476",
-      "updatedAt": "2026-12-17T01:41:08Z",
+      "runId": 49972268718,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49972268718",
+      "updatedAt": "2026-12-17T04:27:34Z",
       "source": "logs",
       "results": {
         "total": 933,
@@ -223,9 +223,9 @@
       "workflow": "windows-intel-clang-vk.yaml",
       "label": "Clang",
       "conclusion": "success",
-      "runId": 49939378555,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49939378555",
-      "updatedAt": "2026-12-17T01:18:29Z",
+      "runId": 49973085829,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49973085829",
+      "updatedAt": "2026-12-17T04:31:11Z",
       "source": "logs",
       "results": {
         "total": 933,
@@ -287,9 +287,9 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 49969025960,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49969025960",
-      "updatedAt": "2026-12-17T03:41:28Z",
+      "runId": 49976904155,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49976904155",
+      "updatedAt": "2026-12-17T04:40:39Z",
       "source": "logs",
       "results": {
         "total": 933,
@@ -311,9 +311,9 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 49968833932,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49968833932",
-      "updatedAt": "2026-12-17T03:38:51Z",
+      "runId": 49976728918,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/49976728918",
+      "updatedAt": "2026-12-17T04:38:04Z",
       "source": "logs",
       "results": {
         "total": 933,
