@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:03:21.357741+00:00",
+  "generatedAt": "2026-12-17T16:03:09.451733+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -295,23 +295,23 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 50065258564,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50065258564",
-      "updatedAt": "2026-12-17T13:48:29Z",
+      "runId": 50090262187,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50090262187",
+      "updatedAt": "2026-12-17T15:40:22Z",
       "source": "logs",
       "results": {
-        "total": 933,
-        "passed": 594,
+        "total": 936,
+        "passed": 597,
         "failed": 0,
         "xfail": 144,
         "xpass": 0,
         "unsupported": 195,
-        "passRate": 63.7
+        "passRate": 63.8
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "63.7%",
+        "message": "63.8%",
         "color": "yellowgreen"
       }
     },
@@ -319,23 +319,23 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 50065008641,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50065008641",
-      "updatedAt": "2026-12-17T13:45:51Z",
+      "runId": 50089905684,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50089905684",
+      "updatedAt": "2026-12-17T15:37:45Z",
       "source": "logs",
       "results": {
-        "total": 933,
+        "total": 936,
         "passed": 578,
         "failed": 0,
-        "xfail": 158,
+        "xfail": 161,
         "xpass": 2,
         "unsupported": 195,
-        "passRate": 62.0
+        "passRate": 61.8
       },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "62.0% (fail)",
+        "message": "61.8% (fail)",
         "color": "red"
       }
     },
