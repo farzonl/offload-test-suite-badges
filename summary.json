@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:03:00.693708+00:00",
+  "generatedAt": "2026-12-21T23:03:04.917666+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -295,23 +295,23 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 50893253062,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50893253062",
-      "updatedAt": "2026-12-21T20:40:41Z",
+      "runId": 50915826046,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50915826046",
+      "updatedAt": "2026-12-21T22:43:35Z",
       "source": "logs",
       "results": {
-        "total": 946,
-        "passed": 600,
+        "total": 954,
+        "passed": 608,
         "failed": 0,
         "xfail": 144,
         "xpass": 0,
         "unsupported": 202,
-        "passRate": 63.4
+        "passRate": 63.7
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "63.4%",
+        "message": "63.7%",
         "color": "yellowgreen"
       }
     },
@@ -319,23 +319,23 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "success",
-      "runId": 50893015430,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50893015430",
-      "updatedAt": "2026-12-21T20:38:09Z",
+      "runId": 50915682003,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50915682003",
+      "updatedAt": "2026-12-21T22:38:24Z",
       "source": "logs",
       "results": {
-        "total": 946,
-        "passed": 582,
+        "total": 954,
+        "passed": 590,
         "failed": 0,
         "xfail": 162,
         "xpass": 0,
         "unsupported": 202,
-        "passRate": 61.5
+        "passRate": 61.8
       },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "61.5%",
+        "message": "61.8%",
         "color": "yellowgreen"
       }
     },
