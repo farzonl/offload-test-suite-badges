@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-22T02:04:30.781924+00:00",
+  "generatedAt": "2026-12-22T05:03:29.624891+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
     "windows-intel-dxc-d3d12": {
       "workflow": "windows-intel-dxc-d3d12.yaml",
       "label": "DXC",
-      "conclusion": "success",
-      "runId": 50933580373,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50933580373",
-      "updatedAt": "2026-12-22T00:57:24Z",
+      "conclusion": "failure",
+      "runId": 50969204069,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50969204069",
+      "updatedAt": "2026-12-22T04:42:26Z",
       "source": "logs",
       "results": {
         "total": 954,
-        "passed": 873,
-        "failed": 0,
+        "passed": 872,
+        "failed": 1,
         "xfail": 10,
         "xpass": 0,
         "unsupported": 71,
-        "passRate": 91.5
+        "passRate": 91.4
       },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "91.5%",
-        "color": "brightgreen"
+        "message": "91.4% (fail)",
+        "color": "red"
       }
     },
     "windows-intel-clang-d3d12": {
       "workflow": "windows-intel-clang-d3d12.yaml",
       "label": "Clang",
-      "conclusion": "failure",
-      "runId": 50933021272,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50933021272",
-      "updatedAt": "2026-12-22T00:49:14Z",
+      "conclusion": "success",
+      "runId": 50968959518,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50968959518",
+      "updatedAt": "2026-12-22T04:26:28Z",
       "source": "logs",
       "results": {
         "total": 954,
-        "passed": 767,
-        "failed": 1,
+        "passed": 768,
+        "failed": 0,
         "xfail": 115,
         "xpass": 0,
         "unsupported": 71,
-        "passRate": 80.4
+        "passRate": 80.5
       },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "80.4% (fail)",
-        "color": "red"
+        "message": "80.5%",
+        "color": "green"
       }
     },
     "windows-nvidia-dxc-d3d12": {
@@ -199,9 +199,9 @@
       "workflow": "windows-intel-dxc-vk.yaml",
       "label": "DXC",
       "conclusion": "failure",
-      "runId": 50931179810,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50931179810",
-      "updatedAt": "2026-12-22T00:30:48Z",
+      "runId": 50968190438,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50968190438",
+      "updatedAt": "2026-12-22T04:22:32Z",
       "source": "logs",
       "results": {
         "total": 954,
@@ -223,9 +223,9 @@
       "workflow": "windows-intel-clang-vk.yaml",
       "label": "Clang",
       "conclusion": "success",
-      "runId": 50933273538,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50933273538",
-      "updatedAt": "2026-12-22T00:52:49Z",
+      "runId": 50969081810,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50969081810",
+      "updatedAt": "2026-12-22T04:31:46Z",
       "source": "logs",
       "results": {
         "total": 954,
@@ -295,9 +295,9 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 50946416320,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50946416320",
-      "updatedAt": "2026-12-22T01:42:52Z",
+      "runId": 50973349774,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50973349774",
+      "updatedAt": "2026-12-22T04:44:52Z",
       "source": "logs",
       "results": {
         "total": 954,
@@ -319,9 +319,9 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "success",
-      "runId": 50946178969,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50946178969",
-      "updatedAt": "2026-12-22T01:40:16Z",
+      "runId": 50973170420,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/50973170420",
+      "updatedAt": "2026-12-22T04:42:15Z",
       "source": "logs",
       "results": {
         "total": 954,
