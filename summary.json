@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:03:21.476660+00:00",
+  "generatedAt": "2026-12-31T11:02:55.095221+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -54,33 +54,49 @@
     "windows-nvidia-dxc-d3d12": {
       "workflow": "windows-nvidia-dxc-d3d12.yaml",
       "label": "DXC",
-      "conclusion": "cancelled",
-      "runId": 52707821172,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52707821172",
-      "updatedAt": "2026-12-31T08:30:01Z",
-      "source": null,
-      "results": null,
+      "conclusion": "success",
+      "runId": 52745615781,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52745615781",
+      "updatedAt": "2026-12-31T10:26:39Z",
+      "source": "logs",
+      "results": {
+        "total": 954,
+        "passed": 879,
+        "failed": 0,
+        "xfail": 11,
+        "xpass": 0,
+        "unsupported": 64,
+        "passRate": 92.1
+      },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "cancelled",
-        "color": "lightgrey"
+        "message": "92.1%",
+        "color": "brightgreen"
       }
     },
     "windows-nvidia-clang-d3d12": {
       "workflow": "windows-nvidia-clang-d3d12.yaml",
       "label": "Clang",
-      "conclusion": "cancelled",
-      "runId": 52708228613,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52708228613",
-      "updatedAt": "2026-12-31T08:12:18Z",
-      "source": null,
-      "results": null,
+      "conclusion": "success",
+      "runId": 52746033096,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52746033096",
+      "updatedAt": "2026-12-31T10:56:31Z",
+      "source": "logs",
+      "results": {
+        "total": 954,
+        "passed": 761,
+        "failed": 0,
+        "xfail": 129,
+        "xpass": 0,
+        "unsupported": 64,
+        "passRate": 79.8
+      },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "cancelled",
-        "color": "lightgrey"
+        "message": "79.8%",
+        "color": "green"
       }
     },
     "windows-amd-dxc-warp-d3d12": {
@@ -279,9 +295,9 @@
       "workflow": "macos-dxc-mtl.yaml",
       "label": "DXC",
       "conclusion": "success",
-      "runId": 52932387266,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52932387266",
-      "updatedAt": "2026-12-31T08:45:48Z",
+      "runId": 52945583763,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52945583763",
+      "updatedAt": "2026-12-31T10:14:23Z",
       "source": "logs",
       "results": {
         "total": 954,
@@ -303,9 +319,9 @@
       "workflow": "macos-clang-mtl.yaml",
       "label": "Clang",
       "conclusion": "success",
-      "runId": 52932318931,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52932318931",
-      "updatedAt": "2026-12-31T08:43:05Z",
+      "runId": 52948976874,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52948976874",
+      "updatedAt": "2026-12-31T10:38:16Z",
       "source": "logs",
       "results": {
         "total": 954,
@@ -470,17 +486,25 @@
     "windows-nvidia-dxc-vk": {
       "workflow": "windows-nvidia-dxc-vk.yaml",
       "label": "DXC",
-      "conclusion": "cancelled",
-      "runId": 52707819759,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52707819759",
-      "updatedAt": "2026-12-31T08:10:43Z",
-      "source": null,
-      "results": null,
+      "conclusion": "failure",
+      "runId": 52745603740,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/52745603740",
+      "updatedAt": "2026-12-31T10:38:19Z",
+      "source": "logs",
+      "results": {
+        "total": 954,
+        "passed": 728,
+        "failed": 7,
+        "xfail": 155,
+        "xpass": 1,
+        "unsupported": 63,
+        "passRate": 76.3
+      },
       "badge": {
         "schemaVersion": 1,
         "label": "DXC",
-        "message": "cancelled",
-        "color": "lightgrey"
+        "message": "76.3% (fail)",
+        "color": "red"
       }
     },
     "windows-nvidia-clang-vk": {
