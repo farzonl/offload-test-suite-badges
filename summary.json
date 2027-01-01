@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:02:40.969044+00:00",
+  "generatedAt": "2027-01-01T22:02:52.472762+00:00",
   "repository": "llvm/offload-test-suite",
   "branch": "main",
   "workflows": {
@@ -487,9 +487,9 @@
       "workflow": "windows-nvidia-dxc-vk.yaml",
       "label": "DXC",
       "conclusion": "failure",
-      "runId": 53162632484,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/53162632484",
-      "updatedAt": "2027-01-01T18:12:48Z",
+      "runId": 53191803954,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/53191803954",
+      "updatedAt": "2027-01-01T21:39:40Z",
       "source": "logs",
       "results": {
         "total": 954,
@@ -511,23 +511,23 @@
       "workflow": "windows-nvidia-clang-vk.yaml",
       "label": "Clang",
       "conclusion": "failure",
-      "runId": 53163052573,
-      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/53163052573",
-      "updatedAt": "2027-01-01T18:26:45Z",
+      "runId": 53192169648,
+      "runUrl": "https://github.com/llvm/offload-test-suite/actions/runs/53192169648",
+      "updatedAt": "2027-01-01T21:52:40Z",
       "source": "logs",
       "results": {
         "total": 954,
-        "passed": 649,
-        "failed": 65,
+        "passed": 647,
+        "failed": 67,
         "xfail": 180,
         "xpass": 6,
         "unsupported": 54,
-        "passRate": 68.0
+        "passRate": 67.8
       },
       "badge": {
         "schemaVersion": 1,
         "label": "Clang",
-        "message": "68.0% (fail)",
+        "message": "67.8% (fail)",
         "color": "red"
       }
     },
